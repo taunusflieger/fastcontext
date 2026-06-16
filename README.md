@@ -148,6 +148,9 @@ Useful CLI options:
 | `--query`, `-q` | Natural-language exploration request. |
 | `--traj`, `-t` | JSONL trajectory output path. |
 | `--max-turns` | Maximum exploration turns before forcing a final answer. |
+| `--temperature` | Sampling temperature. Defaults to `FASTCONTEXT_TEMPERATURE`, `TEMPERATURE`, then `1.0`. |
+| `--top-p` | Nucleus sampling value. Defaults to `FASTCONTEXT_TOP_P`, `TOP_P`, then `0.95`. |
+| `--max-tokens` | Maximum completion tokens. Defaults to `FASTCONTEXT_MAX_TOKENS`, `MAX_TOKENS`, then `32000`. |
 | `--verbose` | Print intermediate messages and runtime information. |
 | `--citation` | Return only the `<final_answer>` block when present. |
 

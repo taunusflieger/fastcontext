@@ -49,7 +49,11 @@ class Agent:
                 await self.context.add(
                     Message(
                         role="user",
-                        content="Max number of turns reached. Please provide the final answer based on the information you have gathered.",
+                        content=(
+                            "Max number of turns reached. Provide the final answer using only file paths and "
+                            "line ranges that appeared in successful tool results. If you did not gather "
+                            "grounded file-line evidence, say so and return an empty <final_answer> block."
+                        ),
                     )
                 )
 

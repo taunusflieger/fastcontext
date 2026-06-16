@@ -21,6 +21,9 @@ def make_fastcontext_agent(
         model=os.getenv("MODEL"),
         api_key=os.getenv("API_KEY"),
         base_url=os.getenv("BASE_URL"),
+        temperature=kwargs.get("temperature", 1.0),
+        top_p=kwargs.get("top_p", 0.95),
+        max_tokens=kwargs.get("max_tokens", 32_000),
     )
 
     from fastcontext.agent.tool.glob import GlobTool
